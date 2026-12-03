@@ -369,8 +369,8 @@ END: DL BGG PRODUCT INFO - DATA
               <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
             <div class="dl-bgg-info__badge-text">
+              <span class="dl-bgg-info__label">Spelare</span>
               <span class="dl-bgg-info__value">{{ dl_players_text | strip }}</span>
-              <span class="dl-bgg-info__label">spelare</span>
             </div>
           </div>
         {%- endif -%}
@@ -381,8 +381,8 @@ END: DL BGG PRODUCT INFO - DATA
               <path d="M5 21h14M6 21v-9h12v9M8 12V9h8v3M12 9V4M10 7l2-3 2 3M6 16h12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
             <div class="dl-bgg-info__badge-text">
+              <span class="dl-bgg-info__label">Ålder</span>
               <span class="dl-bgg-info__value">{{ dl_min_age }}+</span>
-              <span class="dl-bgg-info__label">ålder</span>
             </div>
           </div>
         {%- endif -%}
@@ -394,8 +394,8 @@ END: DL BGG PRODUCT INFO - DATA
               <path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
             <div class="dl-bgg-info__badge-text">
+              <span class="dl-bgg-info__label">Speltid</span>
               <span class="dl-bgg-info__value">{{ dl_time_text | strip }} min</span>
-              <span class="dl-bgg-info__label">speltid</span>
             </div>
           </div>
         {%- endif -%}
@@ -406,8 +406,9 @@ END: DL BGG PRODUCT INFO - DATA
               <path d="m12 3 2.78 5.63 6.22.9-4.5 4.39 1.06 6.2L12 17.2l-5.56 2.92 1.06-6.2L3 9.53l6.22-.9L12 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
             </svg>
             <div class="dl-bgg-info__badge-text">
+              <span class="dl-bgg-info__label">BGG-betyg</span>
               <span class="dl-bgg-info__value">{{ dl_rating_text }} / 10</span>
-<span class="dl-bgg-info__label">BGG-betyg</span>            </div>
+            </div>
           </div>
         {%- endif -%}
 
