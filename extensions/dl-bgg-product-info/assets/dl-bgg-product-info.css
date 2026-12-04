@@ -292,6 +292,41 @@
   }
 }
 
+
+.dl-bgg-info[data-dl-display-mode="boardgame"] {
+  min-width: 0;
+  container: dl-bgg-boardgame / inline-size;
+}
+
+.dl-bgg-info[data-dl-display-mode="boardgame"] .dl-bgg-info__badges {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@container dl-bgg-boardgame (min-width: 660px) {
+  .dl-bgg-info[data-dl-display-mode="boardgame"] .dl-bgg-info__badges {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@container dl-bgg-boardgame (max-width: 319px) {
+  .dl-bgg-info[data-dl-display-mode="boardgame"] .dl-bgg-info__badges {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dl-bgg-info[data-dl-display-mode="boardgame"] .dl-bgg-info__badge {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+@container dl-bgg-boardgame (min-width: 320px) and (max-width: 389px) {
+  .dl-bgg-info[data-dl-display-mode="boardgame"] .dl-bgg-info__badge {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    padding-inline: min(var(--dl-bgg-badge-padding, 12px), 10px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .dl-bgg-info__chevron {
     transition: none;
