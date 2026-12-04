@@ -18,7 +18,9 @@ test("boardgame quick facts are players, age, playtime and BGG rating", () => {
     .map((match) => match[1]);
   assert.deepEqual(conditions, ["dl_has_players", "dl_min_age", "dl_has_time", "dl_rating"]);
   assert.match(boardgame, /\{\{ dl_min_age \}\}\+/);
-  assert.match(boardgame, /<span class="dl-bgg-info__label">ålder<\/span>/);
+  const badgeLabels = [...boardgame.matchAll(/<span class="dl-bgg-info__label">([^<]+)<\/span>\s*<span class="dl-bgg-info__value">/g)]
+    .map((match) => match[1]);
+  assert.deepEqual(badgeLabels, ["Spelare", "Ålder", "Speltid", "BGG-betyg"]);
   assert.doesNotMatch(boardgame, /dl_weight|komplexitet/i);
 });
 
