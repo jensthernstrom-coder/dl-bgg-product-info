@@ -85,6 +85,34 @@
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 135px), 1fr));
 }
 
+
+.dl-bgg-info[data-dl-display-mode="boardgame"] {
+  --dl-bgg-border: rgba(36, 41, 47, 0.17);
+  --dl-bgg-border: color-mix(in srgb, var(--dl-bgg-text) 17%, transparent);
+}
+
+.dl-bgg-info[data-dl-display-mode="boardgame"][data-theme-colors="false"] {
+  --dl-bgg-border: var(--dl-bgg-custom-border);
+  --dl-bgg-border: color-mix(in srgb, var(--dl-bgg-custom-border) 25%, color-mix(in srgb, var(--dl-bgg-text) 15%, var(--dl-bgg-custom-bg)));
+}
+
+.dl-bgg-info[data-dl-display-mode="boardgame"] .dl-bgg-info__badge {
+  background: transparent;
+}
+
+.dl-bgg-info[data-dl-display-mode="boardgame"][data-theme-colors="false"] .dl-bgg-info__badge {
+  background: var(--dl-bgg-custom-bg);
+}
+
+.dl-bgg-info[data-dl-display-mode="boardgame"] .dl-bgg-info__label {
+  opacity: 0.82;
+  font-weight: 500;
+}
+
+.dl-bgg-info[data-dl-display-mode="boardgame"] .dl-bgg-info__value {
+  line-height: 1.3;
+}
+
 /* ==========================================================
    END: DL BGG PRODUCT INFO - BADGES
    ========================================================== */
