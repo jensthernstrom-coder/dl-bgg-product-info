@@ -17,3 +17,6 @@ redirect_urls = [ "https://shopify.dev/apps/default-app-home/api/auth" ]
 
 [build]
 automatically_update_urls_on_dev = true
+
+[network_access]
+allowed_sources = []
